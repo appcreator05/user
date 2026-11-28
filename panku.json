@@ -1,5 +1,14 @@
 [
   {
+    "id": "GH1127",
+    "title": "Hybrid 2007",
+    "category": "Horror Hindi Dubbed",
+    "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1795886587277.jpg",
+    "rating": "4.6",
+    "cast": "Cory Monteith, Justine Bateman, Gordon Tootoosis, Sean Skene, Brandon Jay McLaren",
+    "link": "https://github.com/webmplex-ui/1127/releases/download/1127/Hbri.mp4"
+  },
+  {
     "id": "gh1127",
     "title": "Rob-B-Hood 2006",
     "category": "Hollywood Hindi Dubbed",
