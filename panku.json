@@ -1,6 +1,15 @@
 [
   {
     "id": "gha1125",
+    "title": "Shutter 2008",
+    "category": "Horror Hindi Dubbed",
+    "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1795970290874.jpg",
+    "rating": "5.5",
+    "cast": "Joshua Jackson, Rachael Taylor, Megumi Okina, David Denman, Elly Otoguro",
+    "link": "https://github.com/webmplex-ui/a1125/releases/download/1125/Sherd.mp4"
+  },
+  {
+    "id": "gha1125",
     "title": "Alone in the Dark 2 2008",
     "category": "Horror Hindi Dubbed",
     "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1795970191756.jpg",
