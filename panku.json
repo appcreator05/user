@@ -1,6 +1,15 @@
 [
   {
     "id": "gh1130",
+    "title": "Wither 2013",
+    "category": "Horror Hindi Dubbed",
+    "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1796058461541.jpg",
+    "rating": "5.3",
+    "cast": "Patrik Almkvist, Jessica Blomkvist, Johannes Brost, Lisa Henni, Patrick Saxe",
+    "link": "https://github.com/webmplex-ui/1130/releases/download/1130/Wier.mp4"
+  },
+  {
+    "id": "gh1130",
     "title": "Prometheus 2012",
     "category": "Hollywood Hindi Dubbed",
     "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1796058183889.jpg",
