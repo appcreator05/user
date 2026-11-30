@@ -1,6 +1,15 @@
 [
   {
     "id": "gha1130",
+    "title": "Sinister 2012",
+    "category": "Horror Hindi Dubbed",
+    "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1796057354135.jpg",
+    "rating": "6.9",
+    "cast": "Ethan Hawke, Juliet Rylance, Vincent D'Onofrio, James Ransone, Fred Thompson",
+    "link": "https://github.com/webmplex-ui/1130/releases/download/1130/Siner.mp4"
+  },
+  {
+    "id": "gha1130",
     "title": "House at the End of the Street 2012",
     "category": "Horror Hindi Dubbed",
     "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1796057154667.jpg",
