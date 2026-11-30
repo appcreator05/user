@@ -1,6 +1,15 @@
 [
   {
     "id": "gha1125",
+    "title": "The Ugly Truth 2009",
+    "category": "Hollywood Hindi Dubbed",
+    "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1796053364989.jpg",
+    "rating": "6.5",
+    "cast": "Katherine Heigl, Gerard Butler, Eric Winter, Nick Searcy, Bree Turner",
+    "link": "https://github.com/webmplex-ui/a1125/releases/download/1125/Thlyth.mp4"
+  },
+  {
+    "id": "gha1125",
     "title": "Love Story 2021",
     "category": "South Indian Hindi",
     "poster": "https://cdn.jsdelivr.net/gh/appcreator05/gm@main/img/1796052325464-love.jpg",
