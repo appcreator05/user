@@ -1,6 +1,15 @@
 [
   {
     "id": "gh1202",
+    "title": "Focus 2015",
+    "category": "Hollywood Hindi Dubbed",
+    "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1796151059727.jpg",
+    "rating": "6.9",
+    "cast": "Will Smith, Margot Robbie, Adrian Martinez, Gerald McRaney, Rodrigo Santoro",
+    "link": "https://github.com/webmplex-ui/1202/releases/download/1202/Foc.mp4"
+  },
+  {
+    "id": "gh1202",
     "title": "Harbinger Down 2015",
     "category": "Hollywood Hindi Dubbed",
     "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1796150868364.jpg",
