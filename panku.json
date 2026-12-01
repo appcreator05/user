@@ -1,6 +1,15 @@
 [
   {
     "id": "gh1130",
+    "title": "Crimson Peak 2015",
+    "category": "Horror Hindi Dubbed",
+    "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1796149409374.jpg",
+    "rating": "6.7",
+    "cast": "Mia Wasikowska, Jessica Chastain, Tom Hiddleston, Charlie Hunnam, Jim Beaver",
+    "link": "https://github.com/webmplex-ui/1130/releases/download/1130/Criak.mp4"
+  },
+  {
+    "id": "gh1130",
     "title": "Definition of Fear 2015",
     "category": "Hollywood Hindi Dubbed",
     "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1796149159570.jpg",
