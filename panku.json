@@ -1,6 +1,15 @@
 [
   {
     "id": "gh1202",
+    "title": "Revolt 2017",
+    "category": "Hollywood Hindi Dubbed",
+    "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1796241660676.jpg",
+    "rating": "5.5",
+    "cast": "Lee Pace, Bérénice Marlohe, Jason Flemyng, Sibulele Gcilitshana, Wandile Molebatsi",
+    "link": "https://github.com/webmplex-ui/1202/releases/download/1202/Relt.mp4"
+  },
+  {
+    "id": "gh1202",
     "title": "House of the Disappeared 2017",
     "category": "Horror Hindi Dubbed",
     "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1796241443436.jpg",
