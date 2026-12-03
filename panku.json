@@ -1,6 +1,15 @@
 [
   {
     "id": "gh1202",
+    "title": "Jurassic World: Fallen Kingdom 2018",
+    "category": "Hollywood Hindi Dubbed",
+    "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1796318644472.jpg",
+    "rating": "6.5",
+    "cast": "Chris Pratt, Bryce Dallas Howard, Rafe Spall, Justice Smith, Daniella Pineda",
+    "link": "https://github.com/webmplex-ui/1202/releases/download/1202/Juom.mp4"
+  },
+  {
+    "id": "gh1202",
     "title": "Eighth Grade 2018",
     "category": "Hollywood Hindi Dubbed",
     "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1796318397582.jpg",
