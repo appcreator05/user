@@ -1,6 +1,15 @@
 [
   {
     "id": "gh1202",
+    "title": "Halloween 2018",
+    "category": "Horror Hindi Dubbed",
+    "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1796319348617.jpg",
+    "rating": "6.6",
+    "cast": "Jamie Lee Curtis, Judy Greer, Andi Matichak, James Jude Courtney, Nick Castle",
+    "link": "https://github.com/webmplex-ui/1202/releases/download/1202/Haen.mp4"
+  },
+  {
+    "id": "gh1202",
     "title": "The Rake 2018",
     "category": "Horror Hindi Dubbed",
     "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1796319118988.jpg",
