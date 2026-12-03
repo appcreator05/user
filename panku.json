@@ -1,6 +1,15 @@
 [
   {
     "id": "gh1203",
+    "title": "The Craft: Legacy 2020",
+    "category": "Horror Hindi Dubbed",
+    "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1796322099211.jpg",
+    "rating": "6.1",
+    "cast": "Cailee Spaeny, Zoey Luna, Gideon Adlon, Lovie Simone, David Duchovny",
+    "link": "https://github.com/webmplex-ui/1203/releases/download/1203/Thcy.mp4"
+  },
+  {
+    "id": "gh1203",
     "title": "The Invisible Man 2020",
     "category": "Horror Hindi Dubbed",
     "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1796321858484.jpg",
