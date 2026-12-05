@@ -1,6 +1,15 @@
 [
   {
     "id": "gh1203",
+    "title": "Uthama Puthiran 2010",
+    "category": "South Indian Hindi",
+    "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1796495968953.jpg",
+    "rating": "6.3",
+    "cast": "Dhanush, Genelia D'Souza, Vivek, K. Bhagyaraj, Ashish Vidhyarthi",
+    "link": "https://github.com/webmplex-ui/1203/releases/download/1203/Rakla.mkv"
+  },
+  {
+    "id": "gh1203",
     "title": "Batwara 1947 2026",
     "category": "Bollywood Hindi Movie",
     "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1796495351814.jpg",
