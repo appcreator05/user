@@ -1,6 +1,15 @@
 [
   {
     "id": "gh1203",
+    "title": "Batwara 1947 2026",
+    "category": "Bollywood Hindi Movie",
+    "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1796495351814.jpg",
+    "rating": "6.3",
+    "cast": "Sunny Deol, Preity Zinta, Shabana Azmi, Ali Fazal, Karan Deol",
+    "link": "https://github.com/webmplex-ui/1203/releases/download/1203/Batra.mkv"
+  },
+  {
+    "id": "gh1203",
     "title": "Leo 2023",
     "category": "South Indian Hindi",
     "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1796493100075.jpg",
