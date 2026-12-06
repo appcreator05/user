@@ -1,6 +1,15 @@
 [
   {
     "id": "gh1206",
+    "title": "Red Riding Hood 2011",
+    "category": "Horror Hindi Dubbed",
+    "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1796567840671.jpg",
+    "rating": "6.0",
+    "cast": "Amanda Seyfried, Gary Oldman, Billy Burke, Shiloh Fernandez, Max Irons",
+    "link": "https://github.com/webmplex-ui/1206/releases/download/1206/Reod.mkv"
+  },
+  {
+    "id": "gh1206",
     "title": "Sidelined 2: Intercepted 2025",
     "category": "Hollywood Hindi Dubbed",
     "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1796567481670.jpg",
