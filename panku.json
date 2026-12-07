@@ -1,6 +1,15 @@
 [
   {
     "id": "gh1206",
+    "title": "Scavengers 2013",
+    "category": "Hollywood Hindi Dubbed",
+    "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1796638010931.jpg",
+    "rating": "2.7",
+    "cast": "John Lee Ames, Roark Critchlow, Brett Curtze, Sean Patrick Flanery, Jennifer Jalene",
+    "link": "https://github.com/webmplex-ui/1206/releases/download/1206/Scrs.mkv"
+  },
+  {
+    "id": "gh1206",
     "title": "Shutter Island 2010",
     "category": "Hollywood Hindi Dubbed",
     "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1796589421988.jpg",
