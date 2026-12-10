@@ -1,6 +1,15 @@
 [
   {
     "id": "ghn1210",
+    "title": "Jazbaa 2015",
+    "category": "Bollywood Hindi Movie",
+    "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1796927953844.jpg",
+    "rating": "6.8",
+    "cast": "Aishwarya Rai Bachchan, Irrfan Khan, Shabana Azmi, Chandan Roy Sanyal, Jackie Shroff",
+    "link": "https://github.com/webmplex-ui/n1210/releases/download/1210/Jaa.mkv"
+  },
+  {
+    "id": "ghn1210",
     "title": "Ring Around the Rosie 2006",
     "category": "Horror Hindi Dubbed",
     "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1796926405996.jpg",
