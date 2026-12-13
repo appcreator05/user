@@ -1,6 +1,15 @@
 [
   {
     "id": "ghn1210",
+    "title": "Machine 2017",
+    "category": "Bollywood Hindi Movie",
+    "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1797184688440.jpg",
+    "rating": "3.4",
+    "cast": "Mustafa Burmawala, Kiara Advani, Rishabh Arora, Shabbir Burmawala, Carla Dennis",
+    "link": "https://github.com/webmplex-ui/n1210/releases/download/1210/Mae.mkv"
+  },
+  {
+    "id": "ghn1210",
     "title": "Hellaro 2019",
     "category": "Marathi Movie",
     "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1797184199797.jpg",
