@@ -1,6 +1,15 @@
 [
   {
     "id": "ghn1210",
+    "title": "Kodi 2016",
+    "category": "South Indian Hindi",
+    "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1797186290585.jpg",
+    "rating": "6.1",
+    "cast": "Dhanush, Trisha Krishnan, Anupama Parameswaran, Saranya Ponvannan, G. Marimuthu",
+    "link": "https://github.com/webmplex-ui/n1210/releases/download/1210/Kogi.mkv"
+  },
+  {
+    "id": "ghn1210",
     "title": "Murder Report 2025",
     "category": "Korean Hindi Dubbed",
     "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1797185861540.jpg",
