@@ -1,6 +1,15 @@
 [
   {
     "id": "ghn1210",
+    "title": "Reporting Live 2026",
+    "category": "Bollywood Hindi Movie",
+    "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1797161995255.jpg",
+    "rating": "7.2",
+    "cast": "Parineeti Chopra, Deven Bhojani, Adil Hussain, Shekhar Suman, Amol Palekar",
+    "link": "https://github.com/webmplex-ui/n1210/releases/download/1210/Reve.mkv"
+  },
+  {
+    "id": "ghn1210",
     "title": "Pattas 2020",
     "category": "South Indian Hindi",
     "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1797161784999.jpg",
