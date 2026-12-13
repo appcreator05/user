@@ -1,6 +1,15 @@
 [
   {
     "id": "ghn1210",
+    "title": "Pattas 2020",
+    "category": "South Indian Hindi",
+    "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1797161784999.jpg",
+    "rating": "5.7",
+    "cast": "Dhanush, Sneha, Mehreen Pirzada, Naveen Chandra, Nassar",
+    "link": "https://github.com/webmplex-ui/n1210/releases/download/1210/Pas.mkv"
+  },
+  {
+    "id": "ghn1210",
     "title": "Varisu 2023",
     "category": "South Indian Hindi",
     "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1797151559186.jpg",
