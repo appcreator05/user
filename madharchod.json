@@ -1,6 +1,15 @@
 [
   {
     "id": "gh1214",
+    "title": "Mean Girls 2004",
+    "category": "Hollywood Hindi Dubbed",
+    "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1797251072670.jpg",
+    "rating": "7.2",
+    "cast": "Lindsay Lohan, Rachel McAdams, Lizzy Caplan, Lacey Chabert, Amanda Seyfried",
+    "link": "https://github.com/webmplex-ui/1214/releases/download/1214/Mels.mp4"
+  },
+  {
+    "id": "gh1214",
     "title": "Frozen II 2019",
     "category": "Cartoon Movie",
     "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1797250788485.jpg",
