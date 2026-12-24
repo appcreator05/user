@@ -1,5 +1,104 @@
 [
 {
+  "id": "gh1220",
+  "title": "King 2026",
+  "category": "Bollywood Hindi Movie",
+  "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1798131342914.jpg",
+  "rating": "6.8",
+  "cast": "Shah Rukh Khan, Suhana Khan, Deepika Padukone, Abhishek Bachchan, Rani Mukerji",
+  "link": "https://github.com/webmplex-ui/1220/releases/download/1220/Ki.mkv"
+},
+{
+  "id": "gh1220",
+  "title": "Chor Nikal Ke Bhaga 2 2026",
+  "category": "Bollywood Hindi Movie",
+  "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1798131734555.jpg",
+  "rating": "4.4",
+  "cast": "Yami Gautam Dhar, Sunny Kaushal, Shreyaa Chaudhry, Sharad Kelkar, Indraneil Sengupta",
+  "link": "https://github.com/webmplex-ui/1220/releases/download/1220/Chga.mkv"
+},
+{
+  "id": "gh1220",
+  "title": "The Immortal Wars: Rebirth 2021",
+  "category": "Hollywood Hindi Dubbed",
+  "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1798131847941.jpg",
+  "rating": "6.5",
+  "cast": "Corey Taylor, Destiny Salas, Lindsey Cruz, Julie Garcia-Briceno, Steve Delgado",
+  "link": "https://github.com/webmplex-ui/1220/releases/download/1220/Thrs.mkv"
+},
+{
+  "id": "gh1220",
+  "title": "Carnivorous 2007",
+  "category": "Hollywood Hindi Dubbed",
+  "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1798132154338.jpg",
+  "rating": "2.0",
+  "cast": "Leah Rose, Ryan Schaufler, Adrienne Rusk, Matt Ukena, Tom Lodewyck",
+  "link": "https://github.com/webmplex-ui/1220/releases/download/1220/Caus.mkv"
+},
+{
+  "id": "gh1220",
+  "title": "Samson 2018",
+  "category": "Hollywood Hindi Dubbed",
+  "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1798132466208.jpg",
+  "rating": "5.7",
+  "cast": "Taylor James, Jackson Rathbone, Billy Zane, Caitlin Leahy, Frances Sholto-Douglas",
+  "link": "https://github.com/webmplex-ui/1220/releases/download/1220/Suon.mkv"
+},
+{
+  "id": "gh1220",
+  "title": "Borrego 2022",
+  "category": "Hollywood Hindi Dubbed",
+  "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1798132851800.jpg",
+  "rating": "5.9",
+  "cast": "Lucy Hale, Nicholas Gonzalez, Leynar Gomez, Jorge A. Jimenez, Olivia Trujillo",
+  "link": "https://github.com/webmplex-ui/1220/releases/download/1220/Bogo.mkv"
+},
+{
+  "id": "gh1220",
+  "title": "Ravenswood 2017",
+  "category": "Horror Hindi Dubbed",
+  "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1798133128120.jpg",
+  "rating": "4.8",
+  "cast": "Madeline Marie Dona, Adam Horner, Shane Savage, Isabel Dickson, Jock Campbell",
+  "link": "https://github.com/webmplex-ui/1220/releases/download/1220/Raod.mkv"
+},
+{
+  "id": "gh1220",
+  "title": "Ouija Seance: The Final Game 2018",
+  "category": "Horror Hindi Dubbed",
+  "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1798133364350.jpg",
+  "rating": "3.9",
+  "cast": "Alan Cappelli Goetz, Katharina Sporrer, Holly Mumford, Andrea Fachinetti, Gianfranco Quero",
+  "link": "https://github.com/webmplex-ui/1220/releases/download/1220/Ouce.mkv"
+},
+{
+  "id": "gh1220",
+  "title": "Return to the Blue Lagoon 1991",
+  "category": "Hollywood Hindi Dubbed",
+  "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1798133635727.jpg",
+  "rating": "6.2",
+  "cast": "Milla Jovovich, Brian Krause, Lisa Pelikan, Courtney Barilla, Garette Ratliff Henson",
+  "link": "https://github.com/webmplex-ui/1220/releases/download/1220/Reons.mkv"
+},
+{
+  "id": "gh1220",
+  "title": "The Last Exorcist 2020",
+  "category": "Horror Hindi Dubbed",
+  "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1798133953629.jpg",
+  "rating": "4.5",
+  "cast": "Danny Trejo, Rachele Brooke Smith, Terri Ivens, Nicolas Coster, Leah Ann Cevoli",
+  "link": "https://github.com/webmplex-ui/1220/releases/download/1220/Thist.mkv"
+},
+{
+  "id": "gh1220",
+  "title": "Chokehold 2019",
+  "category": "Hollywood Hindi Dubbed",
+  "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1798134252539.jpg",
+  "rating": "5.0",
+  "cast": "Casper Van Dien, Melissa Croden, Lochlyn Munro, Kip Pardue, Ilona McCrea",
+  "link": "https://github.com/webmplex-ui/1220/releases/download/1220/Chold.mkv"
+},
+{
   "id": "gh1219",
   "title": "Knights of the Zodiac 2023",
   "category": "Hollywood Hindi Dubbed",
