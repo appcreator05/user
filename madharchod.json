@@ -1,6 +1,60 @@
 [
 {
   "id": "gh1220",
+  "title": "Humse Badhkar Kaun 1998",
+  "category": "Bollywood 90s Movie",
+  "poster": "https://cdn.jsdelivr.net/gh/appcreator05/gm@main/img/1798211901846-hums.png",
+  "rating": "7.4",
+  "cast": "Suniel Shetty, Saif Ali Khan, Sonali Bendre, Deepti Bhatnagar, Raza Murad",
+  "link": "https://github.com/webmplex-ui/1220/releases/download/1220/Huun.mkv"
+},
+{
+  "id": "gh1220",
+  "title": "Tees Maar Khan 2010",
+  "category": "Bollywood Hindi Movie",
+  "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1798212498509.jpg",
+  "rating": "3.8",
+  "cast": "Akshay Kumar, Katrina Kaif, Akshaye Khanna, Ali Asgar, Vijay Maurya",
+  "link": "https://github.com/webmplex-ui/1220/releases/download/1220/Ten.mkv"
+},
+{
+  "id": "gh1220",
+  "title": "Zeher 2005",
+  "category": "Bollywood Hindi Movie",
+  "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1798212861288.jpg",
+  "rating": "5.5",
+  "cast": "Emraan Hashmi, Shamita Shetty, Udita Goswami, Sameer Kochhar, Ninad Kamat",
+  "link": "https://github.com/webmplex-ui/1220/releases/download/1220/Zer.mkv"
+},
+{
+  "id": "gh1220",
+  "title": "Naksha 2006",
+  "category": "Bollywood Hindi Movie",
+  "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1798213140246.jpg",
+  "rating": "4.1",
+  "cast": "Sunny Deol, Vivek Oberoi, Sameera Reddy, Jackie Shroff",
+  "link": "https://github.com/webmplex-ui/1220/releases/download/1220/Naha.mkv"
+},
+{
+  "id": "gh1220",
+  "title": "Ajnabee 2001",
+  "category": "Bollywood Hindi Movie",
+  "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1798213453216.jpg",
+  "rating": "5.6",
+  "cast": "Bobby Deol, Akshay Kumar, Kareena Kapoor Khan, Bipasha Basu, Johny Lever",
+  "link": "https://github.com/webmplex-ui/1220/releases/download/1220/Aje.mkv"
+},
+{
+  "id": "gh1220",
+  "title": "Kareeb 1998",
+  "category": "Bollywood 90s Movie",
+  "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1798213776949.jpg",
+  "rating": "6.1",
+  "cast": "Bobby Deol, Shabana Raza, Saurabh Shukla, Johny Lever, Moushumi Chatterjee",
+  "link": "https://github.com/webmplex-ui/1220/releases/download/1220/Kaeb.mkv"
+},
+{
+  "id": "gh1220",
   "title": "Nakhrewaalii 2026",
   "category": "Bollywood Hindi Movie",
   "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1798208625463.jpg",
