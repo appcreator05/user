@@ -1,6 +1,42 @@
 [
 {
   "id": "gh1220",
+  "title": "Nakhrewaalii 2026",
+  "category": "Bollywood Hindi Movie",
+  "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1798208625463.jpg",
+  "rating": "0.0",
+  "cast": "Ansh Duggal, Pragati Srivastava, Akash Makhija, Gopal Datt, Kumud Mishra",
+  "link": "https://github.com/webmplex-ui/1220/releases/download/1220/Nalii.mkv"
+},
+{
+  "id": "gh1220",
+  "title": "Infiltrate 2026",
+  "category": "Hollywood Hindi Dubbed",
+  "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1798208944145.jpg",
+  "rating": "7.2",
+  "cast": "Orphée Ladouceur-Nguyen, Alain Moussi, Tim Rozon, Finn McCager Higgins, Lisa Berry",
+  "link": "https://github.com/webmplex-ui/1220/releases/download/1220/Inte.mkv"
+},
+{
+  "id": "gh1220",
+  "title": "The Night Mother Returns Home 2026",
+  "category": "Horror Hindi Dubbed",
+  "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1798209167374.jpg",
+  "rating": "3.0",
+  "cast": "Seanghuy Heab, Vann Samphors",
+  "link": "https://github.com/webmplex-ui/1220/releases/download/1220/Thme.mkv"
+},
+{
+  "id": "gh1220",
+  "title": "Devdas 1955",
+  "category": "Bollywood Classic Movie",
+  "poster": "https://cdn.jsdelivr.net/gh/appcreator05/gm@main/img/1798210290696-deb.jpg",
+  "rating": "6.1",
+  "cast": "Dilip Kumar, Vyjayanthimala, Suchitra Sen, Motilal, Nazir Hussain",
+  "link": "https://github.com/webmplex-ui/1220/releases/download/1220/Deas.mkv"
+},
+{
+  "id": "gh1220",
   "title": "King 2026",
   "category": "Bollywood Hindi Movie",
   "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1798131342914.jpg",
@@ -7719,7 +7755,7 @@
     "category": "Bollywood 90s Movie",
     "poster": "https://cdn.jsdelivr.net/gh/appcreator05/768@main/5/1786865160598.jpg",
     "rating": "8.0",
-    "video": "17VCH0Rehh-U9MiNQuvF1N4_Ce2lme2cLg",
+    "link": "https://github.com/webmplex-ui/1220/releases/download/1220/Jng.mkv",
     "cast": "Mithun Chakraborty, Aditya Pancholi, Ajay Devgn, Rambha, Vani Viswanath, Sujata Mehta,"
   },
   {
@@ -15081,7 +15117,7 @@
     "category": "Bollywood Hindi Movie",
     "poster": "https://cdn.jsdelivr.net/gh/appcreator05/768@main/5/1786913575110.jpg",
     "rating": "4.0",
-    "video": "1ZTWQSelpOx25yTUV6RNdxbIaao3-bVC0a",
+    "link": "https://github.com/webmplex-ui/1220/releases/download/1220/Awan.mkv",
     "cast": "Emraan Hashmi, Shabana Azmi, Disha Patani, Suvinder Vicky, Vijayant Kohli, Atul Kumar, Aniruddh Rawal, Shriya Saran,"
   },
   {
