@@ -1,6 +1,113 @@
 [
 {
   "id": "gh1220",
+  "title": "Clueless 1995",
+  "category": "Hollywood Hindi Dubbed",
+  "poster": "https://cdn.jsdelivr.net/gh/appcreator05/gm@main/img/1798372052162-clo.jpeg",
+  "rating": "7.2",
+  "cast": "Alicia Silverstone, Stacey Dash, Brittany Murphy, Paul Rudd, Donald Faison",
+  "link": "https://github.com/webmplex-ui/1220/releases/download/1220/Clss.mkv"
+},
+{
+  "id": "gh1227",
+  "title": "Tantara 2026",
+  "category": "Web Series",
+  "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1798375337934.jpg",
+  "rating": "8.0",
+  "cast": "Song Hye-kyo, Gong Yoo, Kim Seol-hyun, Cha Seung-won, Lee Hanee",
+  "episodes": [
+    {
+      "episode": 1,
+      "link": "https://github.com/webmplex-ui/1227/releases/download/1227/s1.mkv"
+    },
+    {
+      "episode": 2,
+      "link": "https://github.com/webmplex-ui/1227/releases/download/1227/s2.mkv"
+    },
+    {
+      "episode": 3,
+      "link": "https://github.com/webmplex-ui/1227/releases/download/1227/s3.mkv"
+    },
+    {
+      "episode": 4,
+      "link": "https://github.com/webmplex-ui/1227/releases/download/1227/s4.mkv"
+    },
+    {
+      "episode": 5,
+      "link": "https://github.com/webmplex-ui/1227/releases/download/1227/s5.mkv"
+    },
+    {
+      "episode": 6,
+      "link": "https://github.com/webmplex-ui/1227/releases/download/1227/s6.mkv"
+    },
+    {
+      "episode": 7,
+      "link": "https://github.com/webmplex-ui/1227/releases/download/1227/s7.mkv"
+    },
+    {
+      "episode": 8,
+      "link": "https://github.com/webmplex-ui/1227/releases/download/1227/s8.mkv"
+    },
+    {
+      "episode": 9,
+      "link": "https://github.com/webmplex-ui/1227/releases/download/1227/s9.mkv"
+    },
+    {
+      "episode": 10,
+      "link": "https://github.com/webmplex-ui/1227/releases/download/1227/s10.mkv"
+    },
+    {
+      "episode": 11,
+      "link": "https://github.com/webmplex-ui/1227/releases/download/1227/s11.mkv"
+    },
+    {
+      "episode": 12,
+      "link": "https://github.com/webmplex-ui/1227/releases/download/1227/s12.mkv"
+    },
+    {
+      "episode": 13,
+      "link": "https://github.com/webmplex-ui/1227/releases/download/1227/s13.mkv"
+    },
+    {
+      "episode": 14,
+      "link": "https://github.com/webmplex-ui/1227/releases/download/1227/s14.mkv"
+    },
+    {
+      "episode": 15,
+      "link": "https://github.com/webmplex-ui/1227/releases/download/1227/s15.mkv"
+    },
+    {
+      "episode": 16,
+      "link": "https://github.com/webmplex-ui/1227/releases/download/1227/s16.mkv"
+    },
+    {
+      "episode": 17,
+      "link": "https://github.com/webmplex-ui/1227/releases/download/1227/s17.mkv"
+    },
+    {
+      "episode": 18,
+      "link": "https://github.com/webmplex-ui/1227/releases/download/1227/s18.mkv"
+    },
+    {
+      "episode": 19,
+      "link": "https://github.com/webmplex-ui/1227/releases/download/1227/s19.mkv"
+    },
+    {
+      "episode": 20,
+      "link": "https://github.com/webmplex-ui/1227/releases/download/1227/s20.mkv"
+    },
+    {
+      "episode": 21,
+      "link": "https://github.com/webmplex-ui/1227/releases/download/1227/s21.mkv"
+    },
+    {
+      "episode": 22,
+      "link": "https://github.com/webmplex-ui/1227/releases/download/1227/s22.mkv"
+    }
+  ]
+},
+{
+  "id": "gh1220",
   "title": "Humse Badhkar Kaun 1998",
   "category": "Bollywood 90s Movie",
   "poster": "https://cdn.jsdelivr.net/gh/appcreator05/gm@main/img/1798211901846-hums.png",
