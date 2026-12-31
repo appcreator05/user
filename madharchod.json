@@ -1,6 +1,37 @@
 [
 {
   "id": "gh1230",
+  "title": "Bandaa Singh Chaudhary 2024",
+  "category": "Bollywood Hindi Movie",
+  "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1798743561405.jpg",
+  "rating": "0.0",
+  "cast": "Arshad Warsi, Meher Vij, Baby Kiara Khanna, Shataf Figar, Shilpi Marwaha",
+  "link": "https://github.com/Appy105/1230/releases/download/1230/Baary.mkv"
+},
+{
+  "id": "gh1230",
+  "title": "He Is Psychometric 2019",
+  "category": "Web Series",
+  "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1798746149331.jpg",
+  "rating": "7.5",
+  "cast": "Jinyoung, Shin Ye-eun, Kim Kwon, Kim Da-som, Jeon Mi-seon",
+  "episodes": [
+    {
+      "episode": 1,
+      "link": "https://github.com/Appy105/1230/releases/download/1230/Ep1.mkv"
+    },
+    {
+      "episode": 2,
+      "link": "https://github.com/Appy105/1230/releases/download/1230/Ep2.mkv"
+    },
+    {
+      "episode": 3,
+      "link": "https://github.com/Appy105/1230/releases/download/1230/Ep3.mkv"
+    }
+  ]
+},
+{
+  "id": "gh1230",
   "title": "Before Someone Gets Hurt 2019",
   "category": "Horror Hindi Dubbed",
   "poster": "https://cdn.jsdelivr.net/gh/appcreator05/user@main/img/1798649987208.jpg",
